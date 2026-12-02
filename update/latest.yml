@@ -1,8 +1,8 @@
-version: 1.6.1
+version: 1.6.2
 files:
-  - url: https://github.com/pr1merx/darkorado-updates/releases/download/v1.6.1/Darkorado-Setup.exe
-    sha512: Eydg0usVl4L8tYFMl29pwqsNw48OqNjjwQY5ubQBjSGLbGUhNlFAaV+w/BkF7dfCjd9hFA6hn6rfjEOnFlM4Cw==
-    size: 121472480
-path: https://github.com/pr1merx/darkorado-updates/releases/download/v1.6.1/Darkorado-Setup.exe
-sha512: Eydg0usVl4L8tYFMl29pwqsNw48OqNjjwQY5ubQBjSGLbGUhNlFAaV+w/BkF7dfCjd9hFA6hn6rfjEOnFlM4Cw==
-releaseDate: '2026-12-02T15:50:55.400Z'
+  - url: https://github.com/pr1merx/darkorado-updates/releases/download/v1.6.2/Darkorado-Setup.exe
+    sha512: P7fve5g4XOl030Af6Y/JyMuOM/o086HhTXZkZj8QcPOFtjj5WMWB9REftVUD/tpzycsNysyR6S9RIkcK3kNRhA==
+    size: 121473865
+path: https://github.com/pr1merx/darkorado-updates/releases/download/v1.6.2/Darkorado-Setup.exe
+sha512: P7fve5g4XOl030Af6Y/JyMuOM/o086HhTXZkZj8QcPOFtjj5WMWB9REftVUD/tpzycsNysyR6S9RIkcK3kNRhA==
+releaseDate: '2026-12-02T18:20:09.667Z'
